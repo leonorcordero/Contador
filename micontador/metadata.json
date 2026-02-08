@@ -1,0 +1,8 @@
+
+{
+  "name": "Contador Pro",
+  "description": "Una aplicación de contador minimalista y elegante diseñada para seguimiento rápido con historial de tiempos detallado.",
+  "requestFramePermissions": [
+    "vibrate"
+  ]
+}
